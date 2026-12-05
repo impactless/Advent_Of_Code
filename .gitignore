@@ -1,1 +1,9 @@
+# Compiled binaries: extensionless files in day folders, plus common build outputs
+*/Day*/*
+!*/Day*/*.*
+*.o
+*.out
+*.exe
+
 input.txt
+.vscode/
