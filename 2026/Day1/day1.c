@@ -46,6 +46,7 @@ int main() {
     
     printf("p1: %d\n", result1);
     printf("p2: %d\n", result2);
-
+    
+    fclose(fin);
     return 0;
 }
